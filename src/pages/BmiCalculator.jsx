@@ -106,7 +106,7 @@ function BmiCalculator() {
       {result && (
         <section className="mt-10 flex items-start gap-5 rounded-[9px] border border-[#d5ddd6] bg-white p-[10px] shadow-[0_8px_24px_#47784b0d] max-[700px]:flex-col max-[700px]:gap-3" aria-live="polite">
           {result.advice.img && (
-            <img className="h-[190px] w-[130px] shrink-0 rounded-[9px] border-4 border-white object-cover shadow-[0_4px_12px_#47784b22] max-[700px]:h-[170px] max-[700px]:w-full" src={result.advice.img} alt="" />
+            <img className="h-[190px] w-[130px] shrink-0 rounded-[9px] border-4 border-white object-cover shadow-[0_4px_12px_#47784b22] max-[700px]:h-auto max-[700px]:max-h-[320px] max-[700px]:w-full max-[700px]:object-contain" src={result.advice.img} alt="" />
           )}
           <div className="py-1 text-[.95rem] leading-[1.5] text-[#17231d]">
             <h2 className="mb-1 font-['Outfit'] text-[1.15rem] font-bold">{result.advice.title}</h2>
