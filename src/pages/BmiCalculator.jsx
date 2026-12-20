@@ -79,14 +79,14 @@ function BmiCalculator() {
   }
 
   return (
-    <main className="flex min-h-[570px] flex-1 flex-col bg-white px-[10%] pb-[85px] pt-[55px] max-[700px]:px-[6%]">
+    <main className="flex min-h-[570px] flex-1 flex-col bg-white px-[10%] pb-[85px] pt-[55px] max-[700px]:px-[6%] max-[420px]:px-4 max-[420px]:pb-12 max-[420px]:pt-8">
       <div className="grid grid-cols-2 gap-[10%] max-[700px]:grid-cols-1 max-[700px]:gap-0">
         <section className="relative pt-10">
         <p className="mb-[14px] text-[.75rem] font-bold uppercase tracking-[.14em] text-[#4a9b50]">Conoce tu punto de partida</p>
-        <h1 className="mb-[22px] max-w-[460px] font-['Outfit'] text-[clamp(2.4rem,4vw,3.8rem)] font-bold leading-none">Calculadora de IMC</h1>
+        <h1 className="mb-[22px] max-w-[460px] font-['Outfit'] text-[clamp(2.2rem,7vw,3.8rem)] font-bold leading-none">Calculadora de IMC</h1>
         <p className="max-w-[470px] leading-[1.65] text-[#64736a]">Ingresa tus datos para obtener una referencia y empezar a cuidar mejor tu estilo de vida.</p>
         </section>
-        <form className="mt-6 flex flex-col self-start rounded-[14px] border border-[#dfebe0] bg-[#f7fbf5] p-[30px] shadow-[0_16px_40px_#47784b12]" onSubmit={calculateBmi}>
+        <form className="mt-6 flex w-full flex-col self-start rounded-[14px] border border-[#dfebe0] bg-[#f7fbf5] p-[30px] shadow-[0_16px_40px_#47784b12] max-[420px]:p-5" onSubmit={calculateBmi}>
         <label className="mb-2 text-[.86rem] font-bold" htmlFor="weight">Peso <span className="font-normal text-[#64736a]">(kg)</span></label>
         <input className="mb-5 rounded-[6px] border border-[#c8d7ca] bg-white p-3 focus:border-[#4a9b50] focus:outline-2 focus:outline-[#bfe9ad]" id="weight" min="1" onChange={(event) => setWeight(event.target.value)} placeholder="Ej. 68" type="number" value={weight} />
         <label className="mb-2 text-[.86rem] font-bold" htmlFor="height">Altura <span className="font-normal text-[#64736a]">(m)</span></label>
@@ -104,9 +104,9 @@ function BmiCalculator() {
         </form>
       </div>
       {result && (
-        <section className="mt-10 flex items-start gap-5 rounded-[9px] border border-[#d5ddd6] bg-white p-[10px] shadow-[0_8px_24px_#47784b0d]" aria-live="polite">
+        <section className="mt-10 flex items-start gap-5 rounded-[9px] border border-[#d5ddd6] bg-white p-[10px] shadow-[0_8px_24px_#47784b0d] max-[700px]:flex-col max-[700px]:gap-3" aria-live="polite">
           {result.advice.img && (
-            <img className="h-[190px] w-[130px] shrink-0 rounded- border-4 border-white object-cover shadow-[0_4px_12px_#47784b22] max-[700px]:h-[90px] max-[700px]:w-[90px]" src={result.advice.img} alt="" />
+            <img className="h-[190px] w-[130px] shrink-0 rounded-[9px] border-4 border-white object-cover shadow-[0_4px_12px_#47784b22] max-[700px]:h-[170px] max-[700px]:w-full" src={result.advice.img} alt="" />
           )}
           <div className="py-1 text-[.95rem] leading-[1.5] text-[#17231d]">
             <h2 className="mb-1 font-['Outfit'] text-[1.15rem] font-bold">{result.advice.title}</h2>

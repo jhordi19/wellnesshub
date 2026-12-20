@@ -4,11 +4,11 @@ function Home({ onNavigate }) {
   return (
     <main className="flex-1">
       <section
-        className="relative flex min-h-[480px] items-center justify-center overflow-hidden bg-cover bg-center px-[11%] py-[65px] text-center max-[700px]:min-h-[470px] max-[700px]:px-[8%]"
+        className="relative flex min-h-[480px] items-center justify-center overflow-hidden bg-cover bg-center px-[11%] py-[65px] text-center max-[700px]:min-h-[430px] max-[700px]:px-[7%] max-[420px]:min-h-[400px] max-[420px]:py-12"
         style={{ backgroundImage: "url('/fondo.jpeg')" }}
       >
         <div className="relative z-10 max-w-[760px] px-10 py-7 max-[700px]:px-5">
-          <h1 className="mx-auto mb-[18px] max-w-[700px] font-['Outfit'] text-[clamp(2.2rem,4vw,3.35rem)] font-bold leading-[1.05]">
+          <h1 className="mx-auto mb-[18px] max-w-[700px] font-['Outfit'] text-[clamp(2rem,6vw,3.35rem)] font-bold leading-[1.05]">
             Una buena salud empieza por una buena alimentación
           </h1>
           <p className="mx-auto mb-[25px] max-w-[560px] leading-[1.6] text-[#17231d]">
@@ -24,15 +24,15 @@ function Home({ onNavigate }) {
         </div>
       </section>
 
-      <section className="bg-white px-[8%] py-[66px] text-center">
+      <section className="bg-white px-[8%] py-[66px] text-center max-[700px]:px-[6%] max-[420px]:py-12">
         <div>
           <p className="mb-[14px] text-[.75rem] font-bold uppercase tracking-[.14em] text-[#4a9b50]">
             Pequeños pasos, grandes cambios
           </p>
-          <h2 className="mb-[10px] font-['Outfit'] text-[2rem] font-bold">Los 3 mejores hábitos para tu salud</h2>
+          <h2 className="mb-[10px] font-['Outfit'] text-[clamp(1.55rem,5vw,2rem)] font-bold">Los 3 mejores hábitos para tu salud</h2>
           <p className="mb-0 leading-[1.6] text-[#64736a]">Incorpora estas prácticas a tu día a día y empieza a sentir la diferencia.</p>
         </div>
-        <div className="mx-auto my-[45px] grid max-w-[980px] grid-cols-3 gap-[30px] max-[700px]:grid-cols-1">
+        <div className="mx-auto my-[45px] grid max-w-[980px] grid-cols-3 gap-[30px] max-[700px]:my-8 max-[700px]:grid-cols-1 max-[700px]:gap-5">
           {habits.slice(0, 3).map((habit) => (
             <article className="p-[14px]" key={habit.title}>
               <img className="mx-auto mb-[15px] h-[140px] w-[140px] rounded-full bg-[#eff8eb] object-cover" src={habit.img} alt="" />
